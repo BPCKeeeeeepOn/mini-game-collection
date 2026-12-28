@@ -1,10 +1,10 @@
 {
   "config": {
-    "miniprogram": 1602491,
-    "minigame": 1599862,
-    "web": 2268949,
-    "review": 2268991,
-    "inline": 894099
+    "miniprogram": 1603400,
+    "minigame": 1600102,
+    "web": 2269170,
+    "review": 2269212,
+    "inline": 894320
   },
   "wechatCompiler": {
     "present": true,
@@ -473,15 +473,6 @@
       "height": 844,
       "isolated": true,
       "errors": []
-    },
-    {
-      "width": 312,
-      "height": 663,
-      "embedded": true,
-      "errors": [],
-      "firstDish": true,
-      "undo": true,
-      "practiceIsolation": true
     }
   ],
   "campaign": {

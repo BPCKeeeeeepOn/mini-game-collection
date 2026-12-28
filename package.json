@@ -1,0 +1,12 @@
+{
+  "name": "mini-game-collection",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "node serve.cjs",
+    "setup": "npm --prefix ./撸串儿啦 ci && npm --prefix ./五味游乐场 ci",
+    "build": "npm --prefix ./撸串儿啦 run build && npm --prefix ./五味游乐场 run build",
+    "test": "npm --prefix ./撸串儿啦 run test:miniapp && npm --prefix ./撸串儿啦 test && npm --prefix ./五味游乐场 test",
+    "verify": "npm run build && npm test"
+  }
+}
