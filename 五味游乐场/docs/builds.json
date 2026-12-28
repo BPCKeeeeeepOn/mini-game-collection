@@ -1,0 +1,31 @@
+{
+  "builds": {
+    "cat": {
+      "web": 2436757,
+      "miniprogram": 1841631,
+      "minigame": 1839599
+    },
+    "sea": {
+      "web": 1823164,
+      "miniprogram": 1379800,
+      "minigame": 1377768
+    },
+    "jelly": {
+      "web": 1676454,
+      "miniprogram": 1270176,
+      "minigame": 1268144
+    },
+    "lamp": {
+      "web": 2484365,
+      "miniprogram": 1878754,
+      "minigame": 1876725
+    },
+    "sky": {
+      "web": 1913839,
+      "miniprogram": 1447283,
+      "minigame": 1445254
+    }
+  },
+  "webPortal": 1230880,
+  "offline": 11573622
+}

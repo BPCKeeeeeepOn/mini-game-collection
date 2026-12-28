@@ -1,0 +1,468 @@
+{
+  "audio": [
+    {
+      "id": "cat",
+      "file": "bump.mp3",
+      "peak": -5.9,
+      "mean": -18.9
+    },
+    {
+      "id": "cat",
+      "file": "chain.mp3",
+      "peak": -5.9,
+      "mean": -20.4
+    },
+    {
+      "id": "cat",
+      "file": "good.mp3",
+      "peak": -6,
+      "mean": -19.9
+    },
+    {
+      "id": "cat",
+      "file": "impact.mp3",
+      "peak": -8.1,
+      "mean": -19.9
+    },
+    {
+      "id": "cat",
+      "file": "lose.mp3",
+      "peak": -6,
+      "mean": -18.8
+    },
+    {
+      "id": "cat",
+      "file": "ping.mp3",
+      "peak": -6,
+      "mean": -19.3
+    },
+    {
+      "id": "cat",
+      "file": "pop.mp3",
+      "peak": -6,
+      "mean": -17.6
+    },
+    {
+      "id": "cat",
+      "file": "slide.mp3",
+      "peak": -7.2,
+      "mean": -21.9
+    },
+    {
+      "id": "cat",
+      "file": "start.mp3",
+      "peak": -5.9,
+      "mean": -19.4
+    },
+    {
+      "id": "cat",
+      "file": "swoosh.mp3",
+      "peak": -10.3,
+      "mean": -24.6
+    },
+    {
+      "id": "cat",
+      "file": "tap.mp3",
+      "peak": -6,
+      "mean": -18.9
+    },
+    {
+      "id": "cat",
+      "file": "theme.mp3",
+      "peak": -7,
+      "mean": -22.2
+    },
+    {
+      "id": "cat",
+      "file": "touch.mp3",
+      "peak": -5.9,
+      "mean": -17.2
+    },
+    {
+      "id": "cat",
+      "file": "win.mp3",
+      "peak": -6,
+      "mean": -18.1
+    },
+    {
+      "id": "sea",
+      "file": "bump.mp3",
+      "peak": -6.1,
+      "mean": -19.2
+    },
+    {
+      "id": "sea",
+      "file": "chain.mp3",
+      "peak": -6,
+      "mean": -17.9
+    },
+    {
+      "id": "sea",
+      "file": "good.mp3",
+      "peak": -6,
+      "mean": -19.4
+    },
+    {
+      "id": "sea",
+      "file": "impact.mp3",
+      "peak": -8.1,
+      "mean": -20.9
+    },
+    {
+      "id": "sea",
+      "file": "lose.mp3",
+      "peak": -5.9,
+      "mean": -18.3
+    },
+    {
+      "id": "sea",
+      "file": "ping.mp3",
+      "peak": -6,
+      "mean": -19.2
+    },
+    {
+      "id": "sea",
+      "file": "pop.mp3",
+      "peak": -6,
+      "mean": -17.6
+    },
+    {
+      "id": "sea",
+      "file": "slide.mp3",
+      "peak": -7.1,
+      "mean": -20.5
+    },
+    {
+      "id": "sea",
+      "file": "start.mp3",
+      "peak": -6,
+      "mean": -16.5
+    },
+    {
+      "id": "sea",
+      "file": "swoosh.mp3",
+      "peak": -10.2,
+      "mean": -24.6
+    },
+    {
+      "id": "sea",
+      "file": "tap.mp3",
+      "peak": -6,
+      "mean": -18.8
+    },
+    {
+      "id": "sea",
+      "file": "theme.mp3",
+      "peak": -7,
+      "mean": -21.3
+    },
+    {
+      "id": "sea",
+      "file": "touch.mp3",
+      "peak": -6,
+      "mean": -17.3
+    },
+    {
+      "id": "sea",
+      "file": "win.mp3",
+      "peak": -6,
+      "mean": -17.6
+    },
+    {
+      "id": "jelly",
+      "file": "bump.mp3",
+      "peak": -6.1,
+      "mean": -18.2
+    },
+    {
+      "id": "jelly",
+      "file": "chain.mp3",
+      "peak": -5.9,
+      "mean": -18.5
+    },
+    {
+      "id": "jelly",
+      "file": "good.mp3",
+      "peak": -6,
+      "mean": -20.3
+    },
+    {
+      "id": "jelly",
+      "file": "impact.mp3",
+      "peak": -8,
+      "mean": -20.1
+    },
+    {
+      "id": "jelly",
+      "file": "lose.mp3",
+      "peak": -6,
+      "mean": -18.4
+    },
+    {
+      "id": "jelly",
+      "file": "ping.mp3",
+      "peak": -6,
+      "mean": -20
+    },
+    {
+      "id": "jelly",
+      "file": "pop.mp3",
+      "peak": -5.9,
+      "mean": -17.6
+    },
+    {
+      "id": "jelly",
+      "file": "slide.mp3",
+      "peak": -7.4,
+      "mean": -20.5
+    },
+    {
+      "id": "jelly",
+      "file": "start.mp3",
+      "peak": -6,
+      "mean": -17.1
+    },
+    {
+      "id": "jelly",
+      "file": "swoosh.mp3",
+      "peak": -10,
+      "mean": -25.1
+    },
+    {
+      "id": "jelly",
+      "file": "tap.mp3",
+      "peak": -6.3,
+      "mean": -19.1
+    },
+    {
+      "id": "jelly",
+      "file": "theme.mp3",
+      "peak": -6.9,
+      "mean": -21.2
+    },
+    {
+      "id": "jelly",
+      "file": "touch.mp3",
+      "peak": -6,
+      "mean": -17.2
+    },
+    {
+      "id": "jelly",
+      "file": "win.mp3",
+      "peak": -5.9,
+      "mean": -17.5
+    },
+    {
+      "id": "lamp",
+      "file": "bump.mp3",
+      "peak": -5.9,
+      "mean": -19.5
+    },
+    {
+      "id": "lamp",
+      "file": "chain.mp3",
+      "peak": -6.1,
+      "mean": -19
+    },
+    {
+      "id": "lamp",
+      "file": "good.mp3",
+      "peak": -6,
+      "mean": -19.4
+    },
+    {
+      "id": "lamp",
+      "file": "impact.mp3",
+      "peak": -8,
+      "mean": -20.4
+    },
+    {
+      "id": "lamp",
+      "file": "lose.mp3",
+      "peak": -5.9,
+      "mean": -18.3
+    },
+    {
+      "id": "lamp",
+      "file": "ping.mp3",
+      "peak": -6,
+      "mean": -19.2
+    },
+    {
+      "id": "lamp",
+      "file": "pop.mp3",
+      "peak": -6,
+      "mean": -17.6
+    },
+    {
+      "id": "lamp",
+      "file": "slide.mp3",
+      "peak": -7.3,
+      "mean": -21.5
+    },
+    {
+      "id": "lamp",
+      "file": "start.mp3",
+      "peak": -5.9,
+      "mean": -18.4
+    },
+    {
+      "id": "lamp",
+      "file": "swoosh.mp3",
+      "peak": -10.3,
+      "mean": -23.1
+    },
+    {
+      "id": "lamp",
+      "file": "tap.mp3",
+      "peak": -5.9,
+      "mean": -18.6
+    },
+    {
+      "id": "lamp",
+      "file": "theme.mp3",
+      "peak": -7,
+      "mean": -21.8
+    },
+    {
+      "id": "lamp",
+      "file": "touch.mp3",
+      "peak": -6,
+      "mean": -17.3
+    },
+    {
+      "id": "lamp",
+      "file": "win.mp3",
+      "peak": -6,
+      "mean": -18.6
+    },
+    {
+      "id": "sky",
+      "file": "bump.mp3",
+      "peak": -6,
+      "mean": -18.5
+    },
+    {
+      "id": "sky",
+      "file": "chain.mp3",
+      "peak": -6,
+      "mean": -18
+    },
+    {
+      "id": "sky",
+      "file": "good.mp3",
+      "peak": -6,
+      "mean": -20.7
+    },
+    {
+      "id": "sky",
+      "file": "impact.mp3",
+      "peak": -7.9,
+      "mean": -19.4
+    },
+    {
+      "id": "sky",
+      "file": "lose.mp3",
+      "peak": -6,
+      "mean": -18.4
+    },
+    {
+      "id": "sky",
+      "file": "ping.mp3",
+      "peak": -6,
+      "mean": -20.5
+    },
+    {
+      "id": "sky",
+      "file": "pop.mp3",
+      "peak": -6,
+      "mean": -17.5
+    },
+    {
+      "id": "sky",
+      "file": "slide.mp3",
+      "peak": -7.3,
+      "mean": -17.1
+    },
+    {
+      "id": "sky",
+      "file": "start.mp3",
+      "peak": -6,
+      "mean": -17.5
+    },
+    {
+      "id": "sky",
+      "file": "swoosh.mp3",
+      "peak": -9.1,
+      "mean": -23.3
+    },
+    {
+      "id": "sky",
+      "file": "tap.mp3",
+      "peak": -5.9,
+      "mean": -19
+    },
+    {
+      "id": "sky",
+      "file": "theme.mp3",
+      "peak": -7,
+      "mean": -19
+    },
+    {
+      "id": "sky",
+      "file": "touch.mp3",
+      "peak": -6,
+      "mean": -17.3
+    },
+    {
+      "id": "sky",
+      "file": "win.mp3",
+      "peak": -6,
+      "mean": -17.6
+    }
+  ],
+  "recordings": [
+    {
+      "file": "release/五味游乐场-实玩合集.mp4",
+      "seconds": "00:00:53.98",
+      "frames": 1617,
+      "peak": -4,
+      "bytes": 15472886
+    },
+    {
+      "file": "release/玩法实录/云朵邮差.mp4",
+      "seconds": "00:00:16.43",
+      "frames": 493,
+      "peak": -6.7,
+      "bytes": 6612503
+    },
+    {
+      "file": "release/玩法实录/果冻碰碰杯.mp4",
+      "seconds": "00:00:14.33",
+      "frames": 430,
+      "peak": -4.7,
+      "bytes": 2325652
+    },
+    {
+      "file": "release/玩法实录/海底弹弹团.mp4",
+      "seconds": "00:00:09.73",
+      "frames": 292,
+      "peak": -4.1,
+      "bytes": 3281825
+    },
+    {
+      "file": "release/玩法实录/猫咪借个道.mp4",
+      "seconds": "00:00:06.90",
+      "frames": 207,
+      "peak": -6.4,
+      "bytes": 1189884
+    },
+    {
+      "file": "release/玩法实录/萤火灯会.mp4",
+      "seconds": "00:00:06.50",
+      "frames": 195,
+      "peak": -5.8,
+      "bytes": 2097424
+    }
+  ]
+}

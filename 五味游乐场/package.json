@@ -1,0 +1,22 @@
+{
+  "name": "five-flavors-arcade",
+  "private": true,
+  "version": "1.0.0",
+  "description": "五味游乐场 · 五款独立的触控小游戏",
+  "scripts": {
+    "art": "node tools/art.cjs",
+    "audio": "node tools/music.cjs",
+    "levels": "node tools/levels.cjs",
+    "build": "node tools/build.cjs",
+    "start": "node tools/serve.cjs",
+    "test": "node tests/suite.cjs",
+    "verify": "npm run build && npm test",
+    "movies": "node tools/capture.cjs",
+    "release": "python3 tools/release.py"
+  },
+  "devDependencies": {
+    "@napi-rs/canvas": "0.1.100",
+    "esbuild": "0.25.12",
+    "jsdom": "26.1.0"
+  }
+}

@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover,user-scalable=no">
+<meta name="theme-color" content="#15254b"><meta name="apple-mobile-web-app-capable" content="yes">
+<title>GAME_TITLE</title>
+<style>
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}html,body{height:100%;width:100%;margin:0;overflow:hidden;overscroll-behavior:none;background:#14213e}
+#stage{position:relative;isolation:isolate;display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(0,1fr);place-items:center;width:100%;height:100vh;height:100dvh;overflow:hidden;padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left)}
+#stage:before{position:absolute;inset:-50px;content:"";background-image:linear-gradient(#140d2166,#120b20ba),var(--back);background-position:center;background-size:cover;filter:blur(42px);z-index:-1}
+canvas{display:block;min-width:0;min-height:0;touch-action:none;width:min(100%,52vh,548px);width:min(100%,52dvh,548px);height:min(100%,217vw,1136px);max-width:100%;max-height:100%;box-shadow:0 0 86px #15102788;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none;cursor:pointer;outline:none}
+@media(max-aspect-ratio:3/4) and (max-width:600px){canvas{width:100%;height:100%}}
+button{position:absolute;top:45%;left:50%;transform:translateX(-50%);background:#ffe6a0;color:#3f1e18;border:0;border-radius:15px;padding:14px 20px;font:700 15px sans-serif}#status{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+</style></head>
+<body><main id="stage"><canvas id="play" role="application" aria-label="正在载入 GAME_TITLE">GAME_TITLE</canvas><span role="status" aria-live="polite" id="status"></span><button hidden type="button" id="retry">轻触重新载入</button></main><script>/*INSERT*/</script></body></html>

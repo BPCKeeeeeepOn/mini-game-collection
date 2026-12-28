@@ -1,0 +1,253 @@
+{
+  "perStage": 16,
+  "states": 16018,
+  "peakOverlap": 0.0102,
+  "maxTicks": 306,
+  "steps": 2200164,
+  "unattended": 0,
+  "straight": 0,
+  "forcedFirst": 1,
+  "stats": [
+    {
+      "stage": 1,
+      "fruitRandom": 2,
+      "fruitAimed": 8,
+      "pearlRandom": 8,
+      "pearlAimed": 8,
+      "flight": 16
+    },
+    {
+      "stage": 2,
+      "fruitRandom": 5,
+      "fruitAimed": 2,
+      "pearlRandom": 7,
+      "pearlAimed": 8,
+      "flight": 16
+    },
+    {
+      "stage": 3,
+      "fruitRandom": 1,
+      "fruitAimed": 0,
+      "pearlRandom": 6,
+      "pearlAimed": 8,
+      "flight": 16
+    },
+    {
+      "stage": 4,
+      "fruitRandom": 0,
+      "fruitAimed": 5,
+      "pearlRandom": 6,
+      "pearlAimed": 7,
+      "flight": 16
+    },
+    {
+      "stage": 5,
+      "fruitRandom": 6,
+      "fruitAimed": 6,
+      "pearlRandom": 7,
+      "pearlAimed": 8,
+      "flight": 16
+    },
+    {
+      "stage": 6,
+      "fruitRandom": 6,
+      "fruitAimed": 3,
+      "pearlRandom": 7,
+      "pearlAimed": 7,
+      "flight": 16
+    },
+    {
+      "stage": 7,
+      "fruitRandom": 2,
+      "fruitAimed": 1,
+      "pearlRandom": 4,
+      "pearlAimed": 7,
+      "flight": 16
+    },
+    {
+      "stage": 8,
+      "fruitRandom": 1,
+      "fruitAimed": 6,
+      "pearlRandom": 3,
+      "pearlAimed": 7,
+      "flight": 16
+    },
+    {
+      "stage": 9,
+      "fruitRandom": 3,
+      "fruitAimed": 7,
+      "pearlRandom": 3,
+      "pearlAimed": 8,
+      "flight": 16
+    },
+    {
+      "stage": 10,
+      "fruitRandom": 1,
+      "fruitAimed": 3,
+      "pearlRandom": 6,
+      "pearlAimed": 6,
+      "flight": 16
+    },
+    {
+      "stage": 11,
+      "fruitRandom": 0,
+      "fruitAimed": 7,
+      "pearlRandom": 6,
+      "pearlAimed": 8,
+      "flight": 16
+    },
+    {
+      "stage": 12,
+      "fruitRandom": 0,
+      "fruitAimed": 2,
+      "pearlRandom": 3,
+      "pearlAimed": 7,
+      "flight": 16
+    },
+    {
+      "stage": 13,
+      "fruitRandom": 8,
+      "fruitAimed": 6,
+      "pearlRandom": 2,
+      "pearlAimed": 7,
+      "flight": 16
+    },
+    {
+      "stage": 14,
+      "fruitRandom": 5,
+      "fruitAimed": 5,
+      "pearlRandom": 4,
+      "pearlAimed": 7,
+      "flight": 16
+    },
+    {
+      "stage": 15,
+      "fruitRandom": 7,
+      "fruitAimed": 8,
+      "pearlRandom": 4,
+      "pearlAimed": 8,
+      "flight": 16
+    },
+    {
+      "stage": 16,
+      "fruitRandom": 3,
+      "fruitAimed": 7,
+      "pearlRandom": 4,
+      "pearlAimed": 7,
+      "flight": 16
+    },
+    {
+      "stage": 17,
+      "fruitRandom": 4,
+      "fruitAimed": 8,
+      "pearlRandom": 2,
+      "pearlAimed": 6,
+      "flight": 16
+    },
+    {
+      "stage": 18,
+      "fruitRandom": 6,
+      "fruitAimed": 8,
+      "pearlRandom": 7,
+      "pearlAimed": 7,
+      "flight": 16
+    },
+    {
+      "stage": 19,
+      "fruitRandom": 1,
+      "fruitAimed": 6,
+      "pearlRandom": 2,
+      "pearlAimed": 4,
+      "flight": 16
+    },
+    {
+      "stage": 20,
+      "fruitRandom": 0,
+      "fruitAimed": 2,
+      "pearlRandom": 3,
+      "pearlAimed": 8,
+      "flight": 16
+    },
+    {
+      "stage": 21,
+      "fruitRandom": 6,
+      "fruitAimed": 7,
+      "pearlRandom": 3,
+      "pearlAimed": 6,
+      "flight": 16
+    },
+    {
+      "stage": 22,
+      "fruitRandom": 0,
+      "fruitAimed": 1,
+      "pearlRandom": 3,
+      "pearlAimed": 6,
+      "flight": 14
+    },
+    {
+      "stage": 23,
+      "fruitRandom": 4,
+      "fruitAimed": 3,
+      "pearlRandom": 3,
+      "pearlAimed": 7,
+      "flight": 15
+    },
+    {
+      "stage": 24,
+      "fruitRandom": 0,
+      "fruitAimed": 1,
+      "pearlRandom": 2,
+      "pearlAimed": 8,
+      "flight": 11
+    },
+    {
+      "stage": 25,
+      "fruitRandom": 2,
+      "fruitAimed": 3,
+      "pearlRandom": 0,
+      "pearlAimed": 5,
+      "flight": 6
+    },
+    {
+      "stage": 26,
+      "fruitRandom": 0,
+      "fruitAimed": 0,
+      "pearlRandom": 5,
+      "pearlAimed": 5,
+      "flight": 14
+    },
+    {
+      "stage": 27,
+      "fruitRandom": 1,
+      "fruitAimed": 1,
+      "pearlRandom": 3,
+      "pearlAimed": 6,
+      "flight": 1
+    },
+    {
+      "stage": 28,
+      "fruitRandom": 0,
+      "fruitAimed": 1,
+      "pearlRandom": 5,
+      "pearlAimed": 6,
+      "flight": 2
+    },
+    {
+      "stage": 29,
+      "fruitRandom": 3,
+      "fruitAimed": 3,
+      "pearlRandom": 4,
+      "pearlAimed": 5,
+      "flight": 1
+    },
+    {
+      "stage": 30,
+      "fruitRandom": 0,
+      "fruitAimed": 0,
+      "pearlRandom": 2,
+      "pearlAimed": 8,
+      "flight": 0
+    }
+  ],
+  "avgSettleSeconds": 0.731
+}

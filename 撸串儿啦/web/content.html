@@ -1,0 +1,13 @@
+<div id="luchuan-campaign" lang="zh-CN">
+  <style>
+    #luchuan-campaign{position:relative;display:grid;justify-items:center;align-items:center;width:100%;background:transparent;color-scheme:light;user-select:none;-webkit-user-select:none}
+    #luchuan-campaign canvas{box-sizing:border-box;display:block;width:min(100%,338px);height:auto;aspect-ratio:941/2000;border-radius:15px;background:#27140c;touch-action:none;-webkit-touch-callout:none;box-shadow:0 6px 24px #240c0938}
+    #luchuan-campaign .launch-error{position:absolute;background:#ffde89;color:#55210c;border:none;min-height:48px;padding:10px 22px;border-radius:14px;font-size:16px;font-weight:bold}
+    #luchuan-campaign [role=group]{margin-bottom:10px}
+    #luchuan-campaign [role=status]{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+  </style>
+  <!-- SHORTCUTS -->
+  <canvas class="cursor-interaction" role="application" aria-label="撸串儿啦，点击食材穿竹签" width="941" height="2000"></canvas>
+  <div role="status" aria-live="polite"></div>
+  <button class="launch-error" hidden type="button">加载失败，点此重试</button>
+</div>

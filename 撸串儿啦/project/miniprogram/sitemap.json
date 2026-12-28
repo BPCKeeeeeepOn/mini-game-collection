@@ -1,0 +1,9 @@
+{
+  "desc": "游戏无可索引的内容页",
+  "rules": [
+    {
+      "action": "disallow",
+      "page": "*"
+    }
+  ]
+}

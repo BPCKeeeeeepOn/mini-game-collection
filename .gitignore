@@ -1,0 +1,29 @@
+# 本机依赖、日志和缓存
+.DS_Store
+._*
+Thumbs.db
+node_modules/
+artifacts/
+temp/
+.codeflow/
+.vscode/
+.idea/
+.cache/
+*.log
+npm-debug.log*
+# 本地账号及配置
+project.private.config.json
+.env
+.env.*
+!.env.example
+*.local.js
+*.pem
+*.p8
+*.p12
+*.key
+*.keystore
+*.mobileprovision
+# 压缩包和对应的临时清单由各项目按需生成
+*.zip
+**/release/SHA256*
+**/release/清单.json

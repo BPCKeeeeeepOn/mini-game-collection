@@ -1,0 +1,14 @@
+{
+  "pages": [
+    "pages/play/index"
+  ],
+  "window": {
+    "navigationStyle": "custom",
+    "backgroundColor": "#132345",
+    "navigationBarTextStyle": "white",
+    "navigationBarTitleText": "猫咪借个道",
+    "pageOrientation": "portrait",
+    "enablePullDownRefresh": false
+  },
+  "sitemapLocation": "sitemap.json"
+}

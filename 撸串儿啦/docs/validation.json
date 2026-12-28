@@ -1,0 +1,493 @@
+{
+  "config": {
+    "miniprogram": 1602491,
+    "minigame": 1599862,
+    "web": 2268949,
+    "review": 2268991,
+    "inline": 894099
+  },
+  "wechatCompiler": {
+    "present": true,
+    "./pages/stall/index.wxml": {
+      "tool": "wcc",
+      "bytes": 38782
+    },
+    "./app.wxss": {
+      "tool": "wcsc",
+      "bytes": 65
+    },
+    "./pages/stall/index.wxss": {
+      "tool": "wcsc",
+      "bytes": 242
+    }
+  },
+  "schema": 1,
+  "rules": {
+    "starts": 150,
+    "complete": 150,
+    "taps": 5265,
+    "physicsSnapshots": 780762,
+    "minimumGap": 2.784,
+    "undoChecks": 3097,
+    "midgameUnlocks": 1794,
+    "maxOnTable": 18,
+    "maxPlates": 9,
+    "multiRefills": 289,
+    "sharedTickets": 165,
+    "events": {
+      "ice": 250,
+      "spin": 305,
+      "lid": 260,
+      "coal": 216
+    },
+    "autoTransfers": 530,
+    "longestChain": 4
+  },
+  "difficulty": {
+    "runsPerPolicy": 200,
+    "greedyWins": 10,
+    "firstEightBounds": [
+      0,
+      2,
+      3,
+      4,
+      5,
+      5,
+      3,
+      6
+    ]
+  },
+  "portions": {
+    "plates": 466,
+    "repeated": 142,
+    "pure": 97,
+    "mixed": 45,
+    "refill": 63,
+    "wheel": 14,
+    "ice": 11,
+    "singleTap": true,
+    "queuedTaps": true,
+    "refillUndo": true,
+    "previousBoardUpgrade": true
+  },
+  "refills": {
+    "level": 6,
+    "previousPlates": 6,
+    "afterPlates": 8,
+    "oldRoom": 171,
+    "remainingRoom": 36,
+    "arrivals": 2,
+    "newMatches": [
+      "香菇",
+      "鱿鱼圈"
+    ],
+    "restored": 2
+  },
+  "skewers": {
+    "stage": 6,
+    "completed": 8,
+    "targets": [
+      "牛肉",
+      "青椒"
+    ],
+    "migrated": true,
+    "undo": true,
+    "parked": true,
+    "calm": true,
+    "otherOrder": true
+  },
+  "pockets": {
+    "stage": 7,
+    "plateCount": 7,
+    "food": 16,
+    "arrivals": [
+      [
+        6,
+        7
+      ],
+      [
+        8
+      ]
+    ],
+    "left": true,
+    "centre": true,
+    "right": true,
+    "undo": true,
+    "restored": true,
+    "upgraded": true
+  },
+  "gravity": {
+    "left": 6,
+    "right": 7,
+    "legacyRestores": 2,
+    "midFlightResume": true,
+    "capacityRetry": 13,
+    "lateFall": 18,
+    "narrowEntry": true
+  },
+  "autoTray": {
+    "cornFromSecond": true,
+    "wingsFrom": [
+      3,
+      5
+    ],
+    "maxConsecutive": 4,
+    "queue": true,
+    "automaticWin": true,
+    "unlock": true,
+    "restore": true,
+    "reducedMotion": true,
+    "undo": true,
+    "legacyCoalRecovery": true
+  },
+  "recovery": {
+    "backup": true,
+    "migration": {
+      "level": 8,
+      "stars": 21,
+      "preservedSeats": true,
+      "compatibleLessonMoves": true,
+      "resumed": true
+    },
+    "newerVersionReadOnly": true,
+    "unavailableStorage": true,
+    "rewardOutcomes": [
+      "free",
+      "complete",
+      "cancel",
+      "missingResult",
+      "error",
+      "destroyed"
+    ],
+    "fullSaucerRecovery": true,
+    "stage8Rewind": 5,
+    "blocked": [
+      "lid",
+      "ice",
+      "wheel"
+    ],
+    "bestStars": true,
+    "rollbackSteps": 1,
+    "musicAndEffects": true
+  },
+  "nativeAdapter": [
+    {
+      "kind": "miniprogram",
+      "size": "320x568",
+      "images": 3,
+      "touch": true,
+      "resume": true,
+      "resize": true,
+      "unlock": true,
+      "undo": true,
+      "audioSources": 8
+    },
+    {
+      "kind": "miniprogram",
+      "size": "390x844",
+      "images": 3,
+      "touch": true,
+      "resume": true,
+      "resize": true,
+      "unlock": true,
+      "undo": true,
+      "audioSources": 8
+    },
+    {
+      "kind": "miniprogram",
+      "size": "430x932",
+      "images": 3,
+      "touch": true,
+      "resume": true,
+      "resize": true,
+      "unlock": true,
+      "undo": true,
+      "audioSources": 8
+    },
+    {
+      "kind": "miniprogram",
+      "level": 2,
+      "taps": 21,
+      "parks": 2,
+      "migrated": true,
+      "orders": true,
+      "stars": 3
+    },
+    {
+      "kind": "miniprogram",
+      "level": 6,
+      "taps": 30,
+      "parks": 5,
+      "migrated": true,
+      "orders": true,
+      "stars": 3
+    },
+    {
+      "kind": "miniprogram",
+      "level": 7,
+      "taps": 27,
+      "parks": 3,
+      "migrated": true,
+      "orders": true,
+      "stars": 3
+    },
+    {
+      "kind": "miniprogram",
+      "level": 8,
+      "taps": 30,
+      "parks": 6,
+      "migrated": true,
+      "orders": true,
+      "stars": 3
+    },
+    {
+      "kind": "miniprogram",
+      "level": 6,
+      "restoredVersion": 2,
+      "pepperFirst": true,
+      "stars": 3
+    },
+    {
+      "kind": "miniprogram",
+      "level": 6,
+      "restoredVersion": 4,
+      "manualTaps": 1,
+      "automatic": 3,
+      "undo": true
+    },
+    {
+      "kind": "miniprogram",
+      "level": 6,
+      "restoredVersion": 5,
+      "gravity": true,
+      "newPlateTap": true,
+      "undo": true
+    },
+    {
+      "kind": "miniprogram",
+      "level": 7,
+      "restoredVersion": 5,
+      "gravity": true,
+      "newPlateTap": true,
+      "undo": true
+    },
+    {
+      "kind": "minigame",
+      "size": "320x568",
+      "images": 3,
+      "touch": true,
+      "resume": true,
+      "resize": true,
+      "unlock": true,
+      "undo": true,
+      "audioSources": 8
+    },
+    {
+      "kind": "minigame",
+      "size": "390x844",
+      "images": 3,
+      "touch": true,
+      "resume": true,
+      "resize": true,
+      "unlock": true,
+      "undo": true,
+      "audioSources": 8
+    },
+    {
+      "kind": "minigame",
+      "size": "430x932",
+      "images": 3,
+      "touch": true,
+      "resume": true,
+      "resize": true,
+      "unlock": true,
+      "undo": true,
+      "audioSources": 8
+    },
+    {
+      "kind": "minigame",
+      "level": 2,
+      "taps": 21,
+      "parks": 2,
+      "migrated": true,
+      "orders": true,
+      "stars": 3
+    },
+    {
+      "kind": "minigame",
+      "level": 6,
+      "taps": 30,
+      "parks": 5,
+      "migrated": true,
+      "orders": true,
+      "stars": 3
+    },
+    {
+      "kind": "minigame",
+      "level": 7,
+      "taps": 27,
+      "parks": 3,
+      "migrated": true,
+      "orders": true,
+      "stars": 3
+    },
+    {
+      "kind": "minigame",
+      "level": 8,
+      "taps": 30,
+      "parks": 6,
+      "migrated": true,
+      "orders": true,
+      "stars": 3
+    },
+    {
+      "kind": "minigame",
+      "level": 6,
+      "restoredVersion": 2,
+      "pepperFirst": true,
+      "stars": 3
+    },
+    {
+      "kind": "minigame",
+      "level": 6,
+      "restoredVersion": 4,
+      "manualTaps": 1,
+      "automatic": 3,
+      "undo": true
+    },
+    {
+      "kind": "minigame",
+      "level": 6,
+      "restoredVersion": 5,
+      "gravity": true,
+      "newPlateTap": true,
+      "undo": true
+    },
+    {
+      "kind": "minigame",
+      "level": 7,
+      "restoredVersion": 5,
+      "gravity": true,
+      "newPlateTap": true,
+      "undo": true
+    }
+  ],
+  "webComponent": [
+    {
+      "width": 375,
+      "height": 812,
+      "embedded": false,
+      "errors": [],
+      "firstDish": true,
+      "undo": true
+    },
+    {
+      "width": 320,
+      "height": 568,
+      "embedded": false,
+      "errors": [],
+      "firstDish": true,
+      "undo": true
+    },
+    {
+      "preview": "left",
+      "width": 390,
+      "height": 844,
+      "isolated": true,
+      "gravity": true,
+      "errors": []
+    },
+    {
+      "preview": "right",
+      "width": 390,
+      "height": 844,
+      "isolated": true,
+      "gravity": true,
+      "errors": []
+    },
+    {
+      "preview": 2,
+      "width": 390,
+      "height": 844,
+      "isolated": true,
+      "errors": [],
+      "parks": 2
+    },
+    {
+      "preview": 6,
+      "width": 390,
+      "height": 844,
+      "isolated": true,
+      "cascade": true,
+      "errors": []
+    },
+    {
+      "preview": "swap",
+      "width": 390,
+      "height": 844,
+      "isolated": true,
+      "wingToPepper": true,
+      "errors": []
+    },
+    {
+      "preview": "tray",
+      "width": 390,
+      "height": 844,
+      "isolated": true,
+      "autoTray": true,
+      "errors": []
+    },
+    {
+      "preview": 7,
+      "width": 390,
+      "height": 844,
+      "isolated": true,
+      "errors": []
+    },
+    {
+      "preview": "pocket",
+      "width": 390,
+      "height": 844,
+      "isolated": true,
+      "sideDrop": true,
+      "errors": []
+    },
+    {
+      "preview": 8,
+      "width": 390,
+      "height": 844,
+      "isolated": true,
+      "errors": [],
+      "parks": 6
+    },
+    {
+      "preview": 15,
+      "width": 390,
+      "height": 844,
+      "isolated": true,
+      "errors": []
+    },
+    {
+      "preview": 30,
+      "width": 390,
+      "height": 844,
+      "isolated": true,
+      "errors": []
+    },
+    {
+      "width": 312,
+      "height": 663,
+      "embedded": true,
+      "errors": [],
+      "firstDish": true,
+      "undo": true,
+      "practiceIsolation": true
+    }
+  ],
+  "campaign": {
+    "taps": 1053,
+    "levels": 30,
+    "restored": 9,
+    "stars": 90
+  }
+}

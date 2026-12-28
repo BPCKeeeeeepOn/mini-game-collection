@@ -1,0 +1,105 @@
+{
+  "ok": true,
+  "assets": [
+    {
+      "path": "assets/cat/atlas.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 848,
+      "height": 848,
+      "bytes": 1163919,
+      "color_count": ">65535",
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 170301,
+      "content_bounds": [
+        3,
+        7,
+        845,
+        838
+      ],
+      "problems": []
+    },
+    {
+      "path": "assets/jelly/atlas.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 783,
+      "height": 784,
+      "bytes": 774291,
+      "color_count": ">65535",
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 287069,
+      "content_bounds": [
+        36,
+        3,
+        745,
+        781
+      ],
+      "problems": []
+    },
+    {
+      "path": "assets/lamp/atlas.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 768,
+      "height": 768,
+      "bytes": 1082161,
+      "color_count": ">65535",
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 253,
+      "transparent_pixels": 111732,
+      "content_bounds": [
+        3,
+        3,
+        765,
+        765
+      ],
+      "problems": []
+    },
+    {
+      "path": "assets/sea/atlas.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 747,
+      "height": 747,
+      "bytes": 814327,
+      "color_count": ">65535",
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 190082,
+      "content_bounds": [
+        3,
+        12,
+        744,
+        743
+      ],
+      "problems": []
+    },
+    {
+      "path": "assets/sky/atlas.png",
+      "format": "PNG",
+      "mode": "RGBA",
+      "width": 762,
+      "height": 1152,
+      "bytes": 899609,
+      "color_count": ">65535",
+      "has_alpha": true,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "transparent_pixels": 498528,
+      "content_bounds": [
+        3,
+        25,
+        759,
+        1146
+      ],
+      "problems": []
+    }
+  ]
+}

@@ -1,0 +1,461 @@
+{
+  "version": "1.0.0",
+  "build": {
+    "packages": 10,
+    "wxCompilers": true,
+    "markup": 5,
+    "styles": 10,
+    "media": 170
+  },
+  "routes": {
+    "main": 150,
+    "bonus": 60
+  },
+  "tests": {
+    "backup": {
+      "backup": true,
+      "separate": true,
+      "writeProtection": true,
+      "unavailable": true
+    },
+    "result": [
+      {
+        "id": "cat",
+        "bonus": true,
+        "resume": true,
+        "failure": true,
+        "restart": true,
+        "settings": true,
+        "restore": true,
+        "undo": true
+      },
+      {
+        "id": "sea",
+        "bonus": true,
+        "resume": true,
+        "failure": true,
+        "restart": true,
+        "settings": true,
+        "restore": true,
+        "undo": true
+      },
+      {
+        "id": "jelly",
+        "bonus": true,
+        "resume": true,
+        "failure": true,
+        "restart": true,
+        "settings": true,
+        "restore": true,
+        "undo": true
+      },
+      {
+        "id": "lamp",
+        "bonus": true,
+        "resume": true,
+        "failure": true,
+        "restart": true,
+        "settings": true,
+        "restore": true,
+        "undo": true
+      },
+      {
+        "id": "sky",
+        "bonus": true,
+        "resume": true,
+        "failure": true,
+        "restart": true,
+        "settings": true,
+        "restore": true,
+        "undo": false
+      }
+    ]
+  },
+  "web": {
+    "result": [
+      {
+        "id": "cat",
+        "width": 320,
+        "height": 568,
+        "full": false,
+        "errors": [],
+        "sounds": 4
+      },
+      {
+        "id": "cat",
+        "width": 390,
+        "height": 844,
+        "full": true,
+        "errors": [],
+        "sounds": 10
+      },
+      {
+        "id": "cat",
+        "width": 432,
+        "height": 864,
+        "full": false,
+        "errors": [],
+        "sounds": 4
+      },
+      {
+        "id": "sea",
+        "width": 320,
+        "height": 568,
+        "full": false,
+        "errors": [],
+        "sounds": 4
+      },
+      {
+        "id": "sea",
+        "width": 390,
+        "height": 844,
+        "full": true,
+        "errors": [],
+        "sounds": 14
+      },
+      {
+        "id": "sea",
+        "width": 432,
+        "height": 864,
+        "full": false,
+        "errors": [],
+        "sounds": 4
+      },
+      {
+        "id": "jelly",
+        "width": 320,
+        "height": 568,
+        "full": false,
+        "errors": [],
+        "sounds": 4
+      },
+      {
+        "id": "jelly",
+        "width": 390,
+        "height": 844,
+        "full": true,
+        "errors": [],
+        "sounds": 12
+      },
+      {
+        "id": "jelly",
+        "width": 432,
+        "height": 864,
+        "full": false,
+        "errors": [],
+        "sounds": 4
+      },
+      {
+        "id": "lamp",
+        "width": 320,
+        "height": 568,
+        "full": false,
+        "errors": [],
+        "sounds": 4
+      },
+      {
+        "id": "lamp",
+        "width": 390,
+        "height": 844,
+        "full": true,
+        "errors": [],
+        "sounds": 9
+      },
+      {
+        "id": "lamp",
+        "width": 432,
+        "height": 864,
+        "full": false,
+        "errors": [],
+        "sounds": 4
+      },
+      {
+        "id": "sky",
+        "width": 320,
+        "height": 568,
+        "full": false,
+        "errors": [],
+        "sounds": 4
+      },
+      {
+        "id": "sky",
+        "width": 390,
+        "height": 844,
+        "full": true,
+        "errors": [],
+        "sounds": 14
+      },
+      {
+        "id": "sky",
+        "width": 432,
+        "height": 864,
+        "full": false,
+        "errors": [],
+        "sounds": 4
+      }
+    ],
+    "hubs": [
+      {
+        "offline": false,
+        "entries": 5
+      },
+      {
+        "offline": true,
+        "entries": 5
+      }
+    ]
+  },
+  "native": [
+    {
+      "id": "cat",
+      "type": "miniprogram",
+      "w": 320,
+      "h": 568,
+      "clearAndRestore": false,
+      "errors": 0
+    },
+    {
+      "id": "cat",
+      "type": "miniprogram",
+      "w": 390,
+      "h": 844,
+      "clearAndRestore": true,
+      "errors": 0
+    },
+    {
+      "id": "cat",
+      "type": "miniprogram",
+      "w": 430,
+      "h": 932,
+      "clearAndRestore": false,
+      "errors": 0
+    },
+    {
+      "id": "cat",
+      "type": "minigame",
+      "w": 320,
+      "h": 568,
+      "clearAndRestore": false,
+      "errors": 0
+    },
+    {
+      "id": "cat",
+      "type": "minigame",
+      "w": 390,
+      "h": 844,
+      "clearAndRestore": true,
+      "errors": 0
+    },
+    {
+      "id": "cat",
+      "type": "minigame",
+      "w": 430,
+      "h": 932,
+      "clearAndRestore": false,
+      "errors": 0
+    },
+    {
+      "id": "sea",
+      "type": "miniprogram",
+      "w": 320,
+      "h": 568,
+      "clearAndRestore": false,
+      "errors": 0
+    },
+    {
+      "id": "sea",
+      "type": "miniprogram",
+      "w": 390,
+      "h": 844,
+      "clearAndRestore": true,
+      "errors": 0
+    },
+    {
+      "id": "sea",
+      "type": "miniprogram",
+      "w": 430,
+      "h": 932,
+      "clearAndRestore": false,
+      "errors": 0
+    },
+    {
+      "id": "sea",
+      "type": "minigame",
+      "w": 320,
+      "h": 568,
+      "clearAndRestore": false,
+      "errors": 0
+    },
+    {
+      "id": "sea",
+      "type": "minigame",
+      "w": 390,
+      "h": 844,
+      "clearAndRestore": true,
+      "errors": 0
+    },
+    {
+      "id": "sea",
+      "type": "minigame",
+      "w": 430,
+      "h": 932,
+      "clearAndRestore": false,
+      "errors": 0
+    },
+    {
+      "id": "jelly",
+      "type": "miniprogram",
+      "w": 320,
+      "h": 568,
+      "clearAndRestore": false,
+      "errors": 0
+    },
+    {
+      "id": "jelly",
+      "type": "miniprogram",
+      "w": 390,
+      "h": 844,
+      "clearAndRestore": true,
+      "errors": 0
+    },
+    {
+      "id": "jelly",
+      "type": "miniprogram",
+      "w": 430,
+      "h": 932,
+      "clearAndRestore": false,
+      "errors": 0
+    },
+    {
+      "id": "jelly",
+      "type": "minigame",
+      "w": 320,
+      "h": 568,
+      "clearAndRestore": false,
+      "errors": 0
+    },
+    {
+      "id": "jelly",
+      "type": "minigame",
+      "w": 390,
+      "h": 844,
+      "clearAndRestore": true,
+      "errors": 0
+    },
+    {
+      "id": "jelly",
+      "type": "minigame",
+      "w": 430,
+      "h": 932,
+      "clearAndRestore": false,
+      "errors": 0
+    },
+    {
+      "id": "lamp",
+      "type": "miniprogram",
+      "w": 320,
+      "h": 568,
+      "clearAndRestore": false,
+      "errors": 0
+    },
+    {
+      "id": "lamp",
+      "type": "miniprogram",
+      "w": 390,
+      "h": 844,
+      "clearAndRestore": true,
+      "errors": 0
+    },
+    {
+      "id": "lamp",
+      "type": "miniprogram",
+      "w": 430,
+      "h": 932,
+      "clearAndRestore": false,
+      "errors": 0
+    },
+    {
+      "id": "lamp",
+      "type": "minigame",
+      "w": 320,
+      "h": 568,
+      "clearAndRestore": false,
+      "errors": 0
+    },
+    {
+      "id": "lamp",
+      "type": "minigame",
+      "w": 390,
+      "h": 844,
+      "clearAndRestore": true,
+      "errors": 0
+    },
+    {
+      "id": "lamp",
+      "type": "minigame",
+      "w": 430,
+      "h": 932,
+      "clearAndRestore": false,
+      "errors": 0
+    },
+    {
+      "id": "sky",
+      "type": "miniprogram",
+      "w": 320,
+      "h": 568,
+      "clearAndRestore": false,
+      "errors": 0
+    },
+    {
+      "id": "sky",
+      "type": "miniprogram",
+      "w": 390,
+      "h": 844,
+      "clearAndRestore": true,
+      "errors": 0
+    },
+    {
+      "id": "sky",
+      "type": "miniprogram",
+      "w": 430,
+      "h": 932,
+      "clearAndRestore": false,
+      "errors": 0
+    },
+    {
+      "id": "sky",
+      "type": "minigame",
+      "w": 320,
+      "h": 568,
+      "clearAndRestore": false,
+      "errors": 0
+    },
+    {
+      "id": "sky",
+      "type": "minigame",
+      "w": 390,
+      "h": 844,
+      "clearAndRestore": true,
+      "errors": 0
+    },
+    {
+      "id": "sky",
+      "type": "minigame",
+      "w": 430,
+      "h": 932,
+      "clearAndRestore": false,
+      "errors": 0
+    }
+  ],
+  "campaign": {
+    "complete": 150,
+    "stars": 450,
+    "actions": 4200
+  },
+  "usage": {
+    "fruitDrops": 16018,
+    "fruitMaxPenetration": 0.0102,
+    "unattendedSkyWins": 0,
+    "straightSeaWins": 0
+  }
+}

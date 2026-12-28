@@ -1,0 +1,2 @@
+<canvas id="stage" type="2d" class="stage" disable-scroll="{{true}}" catchtouchstart="start" catchtouchmove="move" catchtouchend="end" catchtouchcancel="cancel"></canvas>
+<view class="error" wx:if="{{error}}" bindtap="mount">画布暂时无法打开，轻触重试</view>

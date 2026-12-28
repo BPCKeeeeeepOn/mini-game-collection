@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0c1037">
+<title>五味游乐场 · 选一款开玩</title>
+<style>
+:root{color-scheme:dark;font-family:"PingFang SC","Microsoft YaHei",system-ui,sans-serif;--banner:min(100vw,180vh,1720px);--ink:#fff2d0}
+*{box-sizing:border-box}body{margin:0;min-height:100vh;background:#090c33;color:var(--ink);overflow-x:hidden;-webkit-tap-highlight-color:transparent}
+body:before{position:fixed;inset:0;content:"";background:radial-gradient(ellipse at 50% 40%,#343979 0%,#191957 52%,#090d32 93%);z-index:-1}
+main{position:relative;min-height:100svh;isolation:isolate;display:flex;flex-direction:column;align-items:center;overflow:hidden;padding:env(safe-area-inset-top) 0 max(18px,env(safe-area-inset-bottom))}
+.banner{width:var(--banner);position:absolute;left:50%;top:env(safe-area-inset-top);transform:translateX(-50%);height:calc(var(--banner) * .417);background:center top /100% 100% no-repeat url("/*HERO*/");z-index:-2;mask-image:linear-gradient(black 64%,transparent 100%);-webkit-mask-image:linear-gradient(black 64%,transparent 100%)}
+header{height:calc(var(--banner) * .229);position:relative;width:100%}
+h1,b.sr{position:absolute;overflow:hidden;width:1px;height:1px;clip-path:inset(50%);margin:0}
+section{display:flex;gap:clamp(12px,1.55vw,26px);width:min(92vw,149vh,1410px);justify-content:center;align-items:center}
+button{font:inherit;color:inherit;border:0;padding:0;cursor:pointer;touch-action:manipulation}
+button:focus-visible{outline:3px solid #fff;outline-offset:5px}
+.game{min-width:0;flex:1;display:block;position:relative;text-align:center;background:linear-gradient(145deg,#fff9c3 0%,#d27b2f 26%,#ffd275 50%,#b14d19 74%,#ffe39b);padding:3px;border-radius:21px;box-shadow:0 3px 0 #742b1d,0 6px 0 #431831,0 18px 21px #08092da1;transition:transform .18s}
+.wrap{overflow:hidden;position:relative;border-radius:18px;background:#0d1937;border:2px solid #411b28}
+.poster{position:relative;aspect-ratio:1/1.49;overflow:hidden;background:#15153f;isolation:isolate}
+.poster:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(6,13,38,.8),transparent 22%);pointer-events:none}
+.poster img{width:100%;height:auto;display:block;transition:transform .35s}
+.caption{position:relative;background:linear-gradient(0deg,#11102f,#191c47);padding:0 2px 13px}
+.label{width:86%;height:clamp(36px,min(3.3vw,5.6vh),51px);margin:-13px auto 0;display:flex;align-items:center;justify-content:center;gap:8px;border-radius:999px;background:linear-gradient(#ffffffe0,transparent 63%),var(--accent);color:#301838;box-shadow:inset 0 0 0 2px #fff9e08c,0 3px 0 #020521bb;font-size:clamp(15px,1.3vw,20px);font-weight:800;letter-spacing:.03em}
+.tri{display:inline-block;border-left:10px solid currentColor;border-top:6px solid transparent;border-bottom:6px solid transparent}
+.desc{display:block;color:#fff4dc;margin:11px 2px 0;font-size:clamp(11px,1.01vw,15px);font-weight:550;line-height:1.3;white-space:nowrap}
+.badge{display:none;position:absolute;left:9px;bottom:23px;border-radius:14px;border:1px solid #ffdf918c;color:#ffe6aa;padding:4px 10px;font-size:13px;background:#120f2dbf;z-index:2;backdrop-filter:blur(6px)}
+.badge.saved{display:block}
+@media(hover:hover){.game:hover{transform:translateY(-9px);box-shadow:0 4px 0 #b57333,0 9px 0 #391633,0 10px 39px #0a0a28,0 0 25px #ffc65756}.game:hover img{transform:scale(1.027)}}
+.game:active{transform:translateY(2px)}
+footer{display:flex;align-items:center;gap:19px;margin:clamp(23px,4vh,42px) auto 0;color:#eee2ce;font-size:clamp(13px,1.15vw,16px);font-weight:650;letter-spacing:.06em}
+footer:before,footer:after{content:"";width:clamp(25px,10vw,160px);height:1px;background:linear-gradient(90deg,transparent,#fdb061)}
+footer:after{transform:rotate(180deg)}footer .token{color:#ffd883}footer .sep{height:15px;width:1px;background:#facc7e6b}
+.stars{position:absolute;inset:0;pointer-events:none;z-index:-1}.stars i{position:absolute;display:block;width:5px;height:5px;transform:rotate(45deg);background:#ffe892;box-shadow:0 0 11px #ffdb83;animation:blink 4s ease-in-out infinite alternate}
+@keyframes blink{from{opacity:.05;scale:.5}to{opacity:.82;scale:1.06}}
+@media(min-width:1720px),(min-aspect-ratio:18/10){.banner{mask-image:linear-gradient(90deg,transparent,black 9%,black 91%,transparent),linear-gradient(black 62%,transparent);mask-composite:intersect;-webkit-mask-composite:source-in}}
+@media(min-height:950px) and (min-width:1500px){main{padding-top:4vh}.banner{top:4vh}}
+@media(max-width:980px) and (orientation:portrait), (max-width:805px){
+ :root{--banner:114vw}section{width:min(94vw,750px);gap:18px 13px;flex-wrap:wrap}header{height:27vw}.game{flex:0 0 calc(33.333% - 12px)}.desc{font-size:12px}.label{height:38px;font-size:15px}
+}
+@media(max-width:570px){
+ :root{--banner:124vw}header{height:31vw}section{width:92vw;gap:4.2vw 3.3vw}
+ .game{flex-basis:calc(50% - 1.65vw);border-radius:16px;padding:2px;box-shadow:0 3px 0 #702b1d,0 6px 12px #06062faf}
+ .wrap{border-width:1px;border-radius:14px}.poster{aspect-ratio:1/1.345}.poster img{position:relative;top:-8%;height:auto}
+ .caption{padding-bottom:9px}.desc{display:none}.label{width:87%;height:34px;margin:-13px auto 0;font-size:15px;gap:7px}.tri{border-width:5px 0 5px 8px}
+ .game:last-child{flex-basis:100%}.game:last-child .wrap{display:flex;align-items:center;justify-content:space-around}
+ .game:last-child .poster{width:49%;height:27vw}.game:last-child .poster img{position:absolute;top:-94%;width:100%}
+ .game:last-child .poster:after{background:linear-gradient(90deg,transparent 70%,#0d1937)}
+ .game:last-child .caption{width:51%;padding:0 3px;background:none}.game:last-child .label{margin:0 auto 4px}.game:last-child .desc{display:block;font-size:clamp(10px,3vw,14px)}
+ .game:last-child .caption:before{content:"云朵邮差";display:block;font-weight:800;margin-bottom:5px;font-size:17px}
+ .badge{font-size:11px;bottom:18px}.game:last-child .badge{bottom:7px}
+ footer{font-size:12px;gap:12px;letter-spacing:0}footer:before,footer:after{width:7vw}
+}
+@media(prefers-reduced-motion:reduce){.game,.poster img{transition:none}.stars i{animation:none;opacity:.42}}
+[hidden]{display:none!important}
+#cabinet{position:fixed;inset:0;height:100dvh;display:flex;flex-direction:column;z-index:10;background:#101331;padding-top:env(safe-area-inset-top)}
+nav{background:#131231;box-shadow:0 3px 15px #0109215a;z-index:1;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;padding:0 max(14px,env(safe-area-inset-left));min-height:47px}
+nav button{display:flex;align-items:center;gap:8px;background:transparent;min-height:44px;font-size:14px;color:#ffe5b0;justify-self:start}
+#expand{justify-self:end}nav strong{font-size:16px}nav svg{width:18px;height:18px;stroke:currentColor;stroke-width:2.45;fill:none;stroke-linecap:round;stroke-linejoin:round}
+#game{flex:1;min-height:0;min-width:0;display:grid;grid-template-rows:minmax(0,1fr);grid-template-columns:minmax(0,1fr)}
+iframe{height:100%;width:100%;min-width:0;min-height:0;border:0;display:block}
+</style>
+</head>
+<body>
+<main id="lobby"><div class="banner" aria-hidden="true"></div><div id="glow" class="stars"></div>
+<header><h1>五味游乐场</h1></header>
+<section id="cards" aria-label="选择游戏"></section>
+<footer><span id="totals">5 款游戏 · 150 关</span><span class="sep"></span><span id="prizes" class="token">★ 0 / 450</span></footer>
+</main>
+<div id="cabinet" hidden>
+<nav><button id="return" type="button"><svg viewBox="0 0 24 24"><path d="M14 5L7 12L14 19"/></svg>游乐场</button>
+<strong id="title"></strong><button type="button" id="expand"><svg viewBox="0 0 24 24"><path d="M9 3H3V9M15 3H21V9M9 21H3V15M15 21H21V15"/></svg>全屏</button></nav>
+<div id="game"></div></div>
+<script>
+'use strict';
+const list=/*ITEMS*/,bundles=/*PAGES*/;
+const E=id=>document.getElementById(id),tags={};
+for(let i=1;i<47;i++){const s=document.createElement('i');s.style.left=(i*197%101)+'%';s.style.top=(i*883%99)+'%';s.style.animationDelay=(-i*.43)+'s';E('glow').appendChild(s)}
+for(const g of list){
+ const b=document.createElement('button');b.type='button';b.className='game';b.style.setProperty('--accent',g.color);b.setAttribute('aria-label',g.title+'，'+g.genre);
+ b.innerHTML='<div class="wrap"><div class="poster"><img alt="" src="'+g.cover+'"><span class="badge"></span></div><div class="caption"><b class="label"><i class="tri"></i>'+g.genre+'</b><span class="desc">'+g.desc+'</span></div></div>';
+ b.onclick=()=>{location.hash=g.id};E('cards').appendChild(b);tags[g.id]=b;
+}
+function update(){
+ let stars=0,clears=0;
+ for(const g of list){
+  let best=0,last;
+  for(let i=0;i<2;i++)try{
+   const saved=JSON.parse(localStorage.getItem('wu.arcade.'+g.id+'.'+i));
+   if(saved&&saved.seq>best){
+     let h=0x811c9dc5;for(let j=0;j<saved.payload.length;j++)h=Math.imul(h^saved.payload.charCodeAt(j),0x01000193);
+     if((h>>>0)!==saved.sum)continue;
+     last=JSON.parse(saved.payload);best=saved.seq;
+   }
+  }catch(_){}
+  const count=last?.stars?.filter(Boolean).length||0;
+  const total=last?.stars?.reduce((a,b)=>a+b,0)||0;
+  const tag=tags[g.id].querySelector('.badge');
+  tag.classList.toggle('saved',!!count||!!last?.plays);
+  tag.textContent=count===30?total+' 颗星':count?'已过 '+count+' 关':'已开局';
+  stars+=total;clears+=count;
+ }
+ E('totals').textContent=clears?'已过 '+clears+' / 150 关':'5 款游戏  ·  150 关';
+ E('prizes').textContent='★ '+stars+' / 450';
+}
+function route(){
+ const pick=list.find(g=>g.id===location.hash.slice(1));
+ const host=E('game');
+ if(host.firstChild)host.firstChild.remove();
+ E('lobby').hidden=!!pick;E('cabinet').hidden=!pick;
+ if(!pick){document.title='五味游乐场 · 选一款开玩';update();return}
+ E('title').textContent=pick.title;document.title=pick.title+' · 五味游乐场';
+ const frame=document.createElement('iframe');frame.title=pick.title;frame.allow='autoplay; fullscreen';
+ if(bundles)frame.srcdoc=bundles[pick.id];else frame.src='./'+pick.id+'.html';
+ host.appendChild(frame);
+}
+E('return').onclick=()=>{
+ if(document.fullscreenElement)document.exitFullscreen().catch(()=>{});
+ const k=location.hash.slice(1);history.replaceState(null,'',location.href.split('#')[0]);route();tags[k]?.focus({preventScroll:true})
+};
+E('expand').hidden=!document.documentElement.requestFullscreen;
+E('expand').onclick=()=>{const box=E('game');box.requestFullscreen().catch(()=>{})};
+addEventListener('keydown',e=>{if(e.key==='Escape'&&location.hash)E('return').click()});
+addEventListener('hashchange',route);addEventListener('storage',()=>{if(!E('lobby').hidden)update()});
+route();
+</script>
+</body>
+</html>

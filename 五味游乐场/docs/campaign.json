@@ -1,0 +1,797 @@
+[
+  {
+    "id": "cat",
+    "cleared": 30,
+    "stars": 90,
+    "inputs": 289,
+    "resumes": 5,
+    "route": [
+      {
+        "level": 1,
+        "score": 2,
+        "inputs": 2
+      },
+      {
+        "level": 2,
+        "score": 4,
+        "inputs": 4
+      },
+      {
+        "level": 3,
+        "score": 5,
+        "inputs": 5
+      },
+      {
+        "level": 4,
+        "score": 6,
+        "inputs": 6
+      },
+      {
+        "level": 5,
+        "score": 7,
+        "inputs": 7
+      },
+      {
+        "level": 6,
+        "score": 8,
+        "inputs": 8
+      },
+      {
+        "level": 7,
+        "score": 6,
+        "inputs": 6
+      },
+      {
+        "level": 8,
+        "score": 7,
+        "inputs": 7
+      },
+      {
+        "level": 9,
+        "score": 8,
+        "inputs": 8
+      },
+      {
+        "level": 10,
+        "score": 9,
+        "inputs": 9
+      },
+      {
+        "level": 11,
+        "score": 10,
+        "inputs": 10
+      },
+      {
+        "level": 12,
+        "score": 11,
+        "inputs": 11
+      },
+      {
+        "level": 13,
+        "score": 7,
+        "inputs": 7
+      },
+      {
+        "level": 14,
+        "score": 8,
+        "inputs": 8
+      },
+      {
+        "level": 15,
+        "score": 9,
+        "inputs": 9
+      },
+      {
+        "level": 16,
+        "score": 10,
+        "inputs": 10
+      },
+      {
+        "level": 17,
+        "score": 11,
+        "inputs": 11
+      },
+      {
+        "level": 18,
+        "score": 12,
+        "inputs": 12
+      },
+      {
+        "level": 19,
+        "score": 9,
+        "inputs": 9
+      },
+      {
+        "level": 20,
+        "score": 10,
+        "inputs": 10
+      },
+      {
+        "level": 21,
+        "score": 11,
+        "inputs": 11
+      },
+      {
+        "level": 22,
+        "score": 12,
+        "inputs": 12
+      },
+      {
+        "level": 23,
+        "score": 13,
+        "inputs": 13
+      },
+      {
+        "level": 24,
+        "score": 14,
+        "inputs": 14
+      },
+      {
+        "level": 25,
+        "score": 11,
+        "inputs": 11
+      },
+      {
+        "level": 26,
+        "score": 12,
+        "inputs": 12
+      },
+      {
+        "level": 27,
+        "score": 13,
+        "inputs": 13
+      },
+      {
+        "level": 28,
+        "score": 14,
+        "inputs": 14
+      },
+      {
+        "level": 29,
+        "score": 14,
+        "inputs": 14
+      },
+      {
+        "level": 30,
+        "score": 16,
+        "inputs": 16
+      }
+    ]
+  },
+  {
+    "id": "sea",
+    "cleared": 30,
+    "stars": 90,
+    "inputs": 160,
+    "resumes": 5,
+    "route": [
+      {
+        "level": 1,
+        "score": 245,
+        "inputs": 2
+      },
+      {
+        "level": 2,
+        "score": 765,
+        "inputs": 2
+      },
+      {
+        "level": 3,
+        "score": 475,
+        "inputs": 1
+      },
+      {
+        "level": 4,
+        "score": 985,
+        "inputs": 1
+      },
+      {
+        "level": 5,
+        "score": 1620,
+        "inputs": 2
+      },
+      {
+        "level": 6,
+        "score": 1735,
+        "inputs": 2
+      },
+      {
+        "level": 7,
+        "score": 1550,
+        "inputs": 2
+      },
+      {
+        "level": 8,
+        "score": 1800,
+        "inputs": 4
+      },
+      {
+        "level": 9,
+        "score": 1905,
+        "inputs": 4
+      },
+      {
+        "level": 10,
+        "score": 1840,
+        "inputs": 3
+      },
+      {
+        "level": 11,
+        "score": 2100,
+        "inputs": 4
+      },
+      {
+        "level": 12,
+        "score": 2890,
+        "inputs": 4
+      },
+      {
+        "level": 13,
+        "score": 2915,
+        "inputs": 4
+      },
+      {
+        "level": 14,
+        "score": 2900,
+        "inputs": 5
+      },
+      {
+        "level": 15,
+        "score": 3560,
+        "inputs": 6
+      },
+      {
+        "level": 16,
+        "score": 3195,
+        "inputs": 6
+      },
+      {
+        "level": 17,
+        "score": 2995,
+        "inputs": 6
+      },
+      {
+        "level": 18,
+        "score": 3365,
+        "inputs": 7
+      },
+      {
+        "level": 19,
+        "score": 3700,
+        "inputs": 6
+      },
+      {
+        "level": 20,
+        "score": 3845,
+        "inputs": 6
+      },
+      {
+        "level": 21,
+        "score": 3975,
+        "inputs": 8
+      },
+      {
+        "level": 22,
+        "score": 4145,
+        "inputs": 7
+      },
+      {
+        "level": 23,
+        "score": 4540,
+        "inputs": 8
+      },
+      {
+        "level": 24,
+        "score": 4355,
+        "inputs": 8
+      },
+      {
+        "level": 25,
+        "score": 5235,
+        "inputs": 8
+      },
+      {
+        "level": 26,
+        "score": 4860,
+        "inputs": 8
+      },
+      {
+        "level": 27,
+        "score": 5055,
+        "inputs": 8
+      },
+      {
+        "level": 28,
+        "score": 5325,
+        "inputs": 9
+      },
+      {
+        "level": 29,
+        "score": 5200,
+        "inputs": 9
+      },
+      {
+        "level": 30,
+        "score": 4990,
+        "inputs": 10
+      }
+    ]
+  },
+  {
+    "id": "jelly",
+    "cleared": 30,
+    "stars": 90,
+    "inputs": 814,
+    "resumes": 5,
+    "route": [
+      {
+        "level": 1,
+        "score": 4,
+        "inputs": 4
+      },
+      {
+        "level": 2,
+        "score": 11,
+        "inputs": 11
+      },
+      {
+        "level": 3,
+        "score": 8,
+        "inputs": 9
+      },
+      {
+        "level": 4,
+        "score": 15,
+        "inputs": 16
+      },
+      {
+        "level": 5,
+        "score": 10,
+        "inputs": 11
+      },
+      {
+        "level": 6,
+        "score": 21,
+        "inputs": 22
+      },
+      {
+        "level": 7,
+        "score": 12,
+        "inputs": 12
+      },
+      {
+        "level": 8,
+        "score": 14,
+        "inputs": 14
+      },
+      {
+        "level": 9,
+        "score": 10,
+        "inputs": 12
+      },
+      {
+        "level": 10,
+        "score": 15,
+        "inputs": 16
+      },
+      {
+        "level": 11,
+        "score": 12,
+        "inputs": 12
+      },
+      {
+        "level": 12,
+        "score": 14,
+        "inputs": 16
+      },
+      {
+        "level": 13,
+        "score": 23,
+        "inputs": 25
+      },
+      {
+        "level": 14,
+        "score": 28,
+        "inputs": 30
+      },
+      {
+        "level": 15,
+        "score": 32,
+        "inputs": 34
+      },
+      {
+        "level": 16,
+        "score": 42,
+        "inputs": 44
+      },
+      {
+        "level": 17,
+        "score": 24,
+        "inputs": 26
+      },
+      {
+        "level": 18,
+        "score": 50,
+        "inputs": 52
+      },
+      {
+        "level": 19,
+        "score": 14,
+        "inputs": 16
+      },
+      {
+        "level": 20,
+        "score": 14,
+        "inputs": 16
+      },
+      {
+        "level": 21,
+        "score": 29,
+        "inputs": 31
+      },
+      {
+        "level": 22,
+        "score": 47,
+        "inputs": 49
+      },
+      {
+        "level": 23,
+        "score": 44,
+        "inputs": 46
+      },
+      {
+        "level": 24,
+        "score": 31,
+        "inputs": 33
+      },
+      {
+        "level": 25,
+        "score": 22,
+        "inputs": 24
+      },
+      {
+        "level": 26,
+        "score": 23,
+        "inputs": 25
+      },
+      {
+        "level": 27,
+        "score": 35,
+        "inputs": 38
+      },
+      {
+        "level": 28,
+        "score": 47,
+        "inputs": 49
+      },
+      {
+        "level": 29,
+        "score": 69,
+        "inputs": 72
+      },
+      {
+        "level": 30,
+        "score": 47,
+        "inputs": 49
+      }
+    ]
+  },
+  {
+    "id": "lamp",
+    "cleared": 30,
+    "stars": 90,
+    "inputs": 531,
+    "resumes": 5,
+    "route": [
+      {
+        "level": 1,
+        "score": 2,
+        "inputs": 2
+      },
+      {
+        "level": 2,
+        "score": 4,
+        "inputs": 4
+      },
+      {
+        "level": 3,
+        "score": 5,
+        "inputs": 5
+      },
+      {
+        "level": 4,
+        "score": 7,
+        "inputs": 7
+      },
+      {
+        "level": 5,
+        "score": 8,
+        "inputs": 8
+      },
+      {
+        "level": 6,
+        "score": 9,
+        "inputs": 9
+      },
+      {
+        "level": 7,
+        "score": 9,
+        "inputs": 9
+      },
+      {
+        "level": 8,
+        "score": 10,
+        "inputs": 10
+      },
+      {
+        "level": 9,
+        "score": 11,
+        "inputs": 11
+      },
+      {
+        "level": 10,
+        "score": 12,
+        "inputs": 12
+      },
+      {
+        "level": 11,
+        "score": 14,
+        "inputs": 14
+      },
+      {
+        "level": 12,
+        "score": 15,
+        "inputs": 15
+      },
+      {
+        "level": 13,
+        "score": 14,
+        "inputs": 14
+      },
+      {
+        "level": 14,
+        "score": 16,
+        "inputs": 16
+      },
+      {
+        "level": 15,
+        "score": 17,
+        "inputs": 17
+      },
+      {
+        "level": 16,
+        "score": 19,
+        "inputs": 19
+      },
+      {
+        "level": 17,
+        "score": 20,
+        "inputs": 20
+      },
+      {
+        "level": 18,
+        "score": 22,
+        "inputs": 22
+      },
+      {
+        "level": 19,
+        "score": 19,
+        "inputs": 19
+      },
+      {
+        "level": 20,
+        "score": 20,
+        "inputs": 20
+      },
+      {
+        "level": 21,
+        "score": 21,
+        "inputs": 21
+      },
+      {
+        "level": 22,
+        "score": 23,
+        "inputs": 23
+      },
+      {
+        "level": 23,
+        "score": 25,
+        "inputs": 25
+      },
+      {
+        "level": 24,
+        "score": 26,
+        "inputs": 26
+      },
+      {
+        "level": 25,
+        "score": 25,
+        "inputs": 25
+      },
+      {
+        "level": 26,
+        "score": 27,
+        "inputs": 27
+      },
+      {
+        "level": 27,
+        "score": 29,
+        "inputs": 29
+      },
+      {
+        "level": 28,
+        "score": 31,
+        "inputs": 31
+      },
+      {
+        "level": 29,
+        "score": 34,
+        "inputs": 34
+      },
+      {
+        "level": 30,
+        "score": 37,
+        "inputs": 37
+      }
+    ]
+  },
+  {
+    "id": "sky",
+    "cleared": 30,
+    "stars": 90,
+    "inputs": 2406,
+    "resumes": 0,
+    "route": [
+      {
+        "level": 1,
+        "score": 1150,
+        "inputs": 71
+      },
+      {
+        "level": 2,
+        "score": 1150,
+        "inputs": 66
+      },
+      {
+        "level": 3,
+        "score": 1395,
+        "inputs": 71
+      },
+      {
+        "level": 4,
+        "score": 1395,
+        "inputs": 64
+      },
+      {
+        "level": 5,
+        "score": 1640,
+        "inputs": 68
+      },
+      {
+        "level": 6,
+        "score": 1985,
+        "inputs": 79
+      },
+      {
+        "level": 7,
+        "score": 1985,
+        "inputs": 83
+      },
+      {
+        "level": 8,
+        "score": 1985,
+        "inputs": 80
+      },
+      {
+        "level": 9,
+        "score": 2230,
+        "inputs": 85
+      },
+      {
+        "level": 10,
+        "score": 2230,
+        "inputs": 86
+      },
+      {
+        "level": 11,
+        "score": 2475,
+        "inputs": 87
+      },
+      {
+        "level": 12,
+        "score": 2720,
+        "inputs": 86
+      },
+      {
+        "level": 13,
+        "score": 2720,
+        "inputs": 86
+      },
+      {
+        "level": 14,
+        "score": 2720,
+        "inputs": 81
+      },
+      {
+        "level": 15,
+        "score": 2965,
+        "inputs": 93
+      },
+      {
+        "level": 16,
+        "score": 2965,
+        "inputs": 80
+      },
+      {
+        "level": 17,
+        "score": 3310,
+        "inputs": 76
+      },
+      {
+        "level": 18,
+        "score": 3555,
+        "inputs": 82
+      },
+      {
+        "level": 19,
+        "score": 3555,
+        "inputs": 94
+      },
+      {
+        "level": 20,
+        "score": 3555,
+        "inputs": 94
+      },
+      {
+        "level": 21,
+        "score": 3800,
+        "inputs": 89
+      },
+      {
+        "level": 22,
+        "score": 3800,
+        "inputs": 82
+      },
+      {
+        "level": 23,
+        "score": 4045,
+        "inputs": 78
+      },
+      {
+        "level": 24,
+        "score": 4290,
+        "inputs": 89
+      },
+      {
+        "level": 25,
+        "score": 4290,
+        "inputs": 100
+      },
+      {
+        "level": 26,
+        "score": 4290,
+        "inputs": 47
+      },
+      {
+        "level": 27,
+        "score": 4635,
+        "inputs": 90
+      },
+      {
+        "level": 28,
+        "score": 4635,
+        "inputs": 56
+      },
+      {
+        "level": 29,
+        "score": 4880,
+        "inputs": 81
+      },
+      {
+        "level": 30,
+        "score": 4905,
+        "inputs": 82
+      }
+    ]
+  }
+]

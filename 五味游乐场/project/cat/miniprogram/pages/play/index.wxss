@@ -1,0 +1,2 @@
+.stage{position:fixed;top:0;left:0;width:100vw;height:100vh;display:block}
+.error{position:fixed;top:44%;left:0;width:100%;text-align:center;padding:32rpx 0;background:#153966;color:#fff3c9;font-size:31rpx}

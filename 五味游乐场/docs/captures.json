@@ -1,0 +1,57 @@
+[
+  {
+    "id": "cat",
+    "title": "猫咪借个道",
+    "level": 2,
+    "frames": 207,
+    "fps": 30,
+    "seconds": 6.9,
+    "events": 10,
+    "peak": 0.4808,
+    "path": "release/玩法实录/猫咪借个道.mp4"
+  },
+  {
+    "id": "sea",
+    "title": "海底弹弹团",
+    "level": 6,
+    "frames": 292,
+    "fps": 30,
+    "seconds": 9.733,
+    "events": 34,
+    "peak": 0.6264,
+    "path": "release/玩法实录/海底弹弹团.mp4"
+  },
+  {
+    "id": "jelly",
+    "title": "果冻碰碰杯",
+    "level": 5,
+    "frames": 430,
+    "fps": 30,
+    "seconds": 14.333,
+    "events": 37,
+    "peak": 0.5791,
+    "path": "release/玩法实录/果冻碰碰杯.mp4"
+  },
+  {
+    "id": "lamp",
+    "title": "萤火灯会",
+    "level": 4,
+    "frames": 195,
+    "fps": 30,
+    "seconds": 6.5,
+    "events": 9,
+    "peak": 0.5157,
+    "path": "release/玩法实录/萤火灯会.mp4"
+  },
+  {
+    "id": "sky",
+    "title": "云朵邮差",
+    "level": 2,
+    "frames": 493,
+    "fps": 30,
+    "seconds": 16.433,
+    "events": 9,
+    "peak": 0.4635,
+    "path": "release/玩法实录/云朵邮差.mp4"
+  }
+]

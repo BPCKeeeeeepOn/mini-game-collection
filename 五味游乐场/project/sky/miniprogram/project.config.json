@@ -1,0 +1,20 @@
+{
+  "description": "云朵邮差",
+  "compileType": "miniprogram",
+  "projectname": "wu-sky-miniprogram",
+  "appid": "touristappid",
+  "libVersion": "3.7.12",
+  "setting": {
+    "es6": true,
+    "enhance": true,
+    "postcss": false,
+    "minified": true,
+    "compileHotReLoad": false,
+    "uploadWithSourceMap": false,
+    "urlCheck": true
+  },
+  "packOptions": {
+    "ignore": []
+  },
+  "condition": {}
+}

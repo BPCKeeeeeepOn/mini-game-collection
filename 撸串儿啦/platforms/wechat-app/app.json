@@ -1,0 +1,14 @@
+{
+  "pages": [
+    "pages/stall/index"
+  ],
+  "window": {
+    "navigationStyle": "custom",
+    "backgroundColor": "#2d130c",
+    "navigationBarTextStyle": "white",
+    "navigationBarTitleText": "撸串儿啦",
+    "pageOrientation": "portrait",
+    "enablePullDownRefresh": false
+  },
+  "sitemapLocation": "sitemap.json"
+}

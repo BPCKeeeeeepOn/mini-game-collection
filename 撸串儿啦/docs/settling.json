@@ -1,0 +1,11 @@
+{
+  "games": 2100,
+  "layouts": 10207,
+  "clears": 16496,
+  "cascades": 2695,
+  "resumed": 123,
+  "capacityLimited": 18,
+  "inspectedFrames": 1662689,
+  "smallestGap": 2.784,
+  "largestFreeFall": 0.01
+}

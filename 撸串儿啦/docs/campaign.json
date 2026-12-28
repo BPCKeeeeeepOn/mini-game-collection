@@ -1,0 +1,221 @@
+{
+  "taps": 1053,
+  "dishes": 466,
+  "progress": [
+    {
+      "level": 1,
+      "taps": 15,
+      "temporary": 0,
+      "automatic": 0,
+      "stars": 3
+    },
+    {
+      "level": 2,
+      "taps": 21,
+      "temporary": 2,
+      "automatic": 2,
+      "stars": 3
+    },
+    {
+      "level": 3,
+      "taps": 24,
+      "temporary": 3,
+      "automatic": 3,
+      "stars": 3
+    },
+    {
+      "level": 4,
+      "taps": 24,
+      "temporary": 4,
+      "automatic": 4,
+      "stars": 3
+    },
+    {
+      "level": 5,
+      "taps": 27,
+      "temporary": 5,
+      "automatic": 5,
+      "stars": 3
+    },
+    {
+      "level": 6,
+      "taps": 30,
+      "temporary": 5,
+      "automatic": 5,
+      "stars": 3
+    },
+    {
+      "level": 7,
+      "taps": 27,
+      "temporary": 3,
+      "automatic": 3,
+      "stars": 3
+    },
+    {
+      "level": 8,
+      "taps": 30,
+      "temporary": 6,
+      "automatic": 6,
+      "stars": 3
+    },
+    {
+      "level": 9,
+      "taps": 30,
+      "temporary": 6,
+      "automatic": 6,
+      "stars": 3
+    },
+    {
+      "level": 10,
+      "taps": 33,
+      "temporary": 7,
+      "automatic": 7,
+      "stars": 3
+    },
+    {
+      "level": 11,
+      "taps": 30,
+      "temporary": 5,
+      "automatic": 5,
+      "stars": 3
+    },
+    {
+      "level": 12,
+      "taps": 33,
+      "temporary": 4,
+      "automatic": 4,
+      "stars": 3
+    },
+    {
+      "level": 13,
+      "taps": 33,
+      "temporary": 6,
+      "automatic": 6,
+      "stars": 3
+    },
+    {
+      "level": 14,
+      "taps": 36,
+      "temporary": 5,
+      "automatic": 5,
+      "stars": 3
+    },
+    {
+      "level": 15,
+      "taps": 33,
+      "temporary": 5,
+      "automatic": 5,
+      "stars": 3
+    },
+    {
+      "level": 16,
+      "taps": 36,
+      "temporary": 4,
+      "automatic": 4,
+      "stars": 3
+    },
+    {
+      "level": 17,
+      "taps": 36,
+      "temporary": 7,
+      "automatic": 7,
+      "stars": 3
+    },
+    {
+      "level": 18,
+      "taps": 39,
+      "temporary": 8,
+      "automatic": 8,
+      "stars": 3
+    },
+    {
+      "level": 19,
+      "taps": 36,
+      "temporary": 7,
+      "automatic": 7,
+      "stars": 3
+    },
+    {
+      "level": 20,
+      "taps": 39,
+      "temporary": 7,
+      "automatic": 7,
+      "stars": 3
+    },
+    {
+      "level": 21,
+      "taps": 39,
+      "temporary": 6,
+      "automatic": 6,
+      "stars": 3
+    },
+    {
+      "level": 22,
+      "taps": 42,
+      "temporary": 6,
+      "automatic": 6,
+      "stars": 3
+    },
+    {
+      "level": 23,
+      "taps": 39,
+      "temporary": 5,
+      "automatic": 5,
+      "stars": 3
+    },
+    {
+      "level": 24,
+      "taps": 42,
+      "temporary": 6,
+      "automatic": 6,
+      "stars": 3
+    },
+    {
+      "level": 25,
+      "taps": 42,
+      "temporary": 9,
+      "automatic": 9,
+      "stars": 3
+    },
+    {
+      "level": 26,
+      "taps": 45,
+      "temporary": 9,
+      "automatic": 9,
+      "stars": 3
+    },
+    {
+      "level": 27,
+      "taps": 45,
+      "temporary": 7,
+      "automatic": 7,
+      "stars": 3
+    },
+    {
+      "level": 28,
+      "taps": 48,
+      "temporary": 8,
+      "automatic": 8,
+      "stars": 3
+    },
+    {
+      "level": 29,
+      "taps": 48,
+      "temporary": 10,
+      "automatic": 10,
+      "stars": 3
+    },
+    {
+      "level": 30,
+      "taps": 51,
+      "temporary": 8,
+      "automatic": 8,
+      "stars": 3
+    }
+  ],
+  "resume": 9,
+  "lid": 4,
+  "ice": 11,
+  "wheel": 15,
+  "mixed": 19
+}

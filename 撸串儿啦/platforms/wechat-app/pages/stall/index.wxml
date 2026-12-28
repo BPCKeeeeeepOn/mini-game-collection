@@ -1,0 +1,2 @@
+<canvas id="barbecue" type="2d" class="stage" disable-scroll="{{true}}" catchtouchstart="press" catchtouchmove="hold" catchtouchend="release" catchtouchcancel="cancel"></canvas>
+<view wx:if="{{error}}" class="error" bindtap="mount">画布暂时不可用，轻触重试</view>

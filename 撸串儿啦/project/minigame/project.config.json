@@ -1,0 +1,20 @@
+{
+  "description": "撸串儿啦 · 夜市三十关",
+  "compileType": "game",
+  "projectname": "luchuan-minigame",
+  "appid": "touristappid",
+  "libVersion": "3.7.12",
+  "setting": {
+    "es6": true,
+    "enhance": true,
+    "postcss": false,
+    "minified": true,
+    "compileHotReLoad": false,
+    "urlCheck": true,
+    "uploadWithSourceMap": false
+  },
+  "packOptions": {
+    "ignore": []
+  },
+  "condition": {}
+}
