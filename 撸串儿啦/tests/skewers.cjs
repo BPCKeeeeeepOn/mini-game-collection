@@ -40,7 +40,7 @@ module.exports=async function check(){
   for(const calm of [false,true]){
     const io=previous(n,legacy);
     let e=env(images,{io,view});
-    if(calm){e.tap('settings');e.tap('pref:calm');e.tap('home')}
+    if(calm){e.tap('settings');e.tap('pref:calm');e.tap('goHome')}
     e.start();assert.deepEqual(e.session.snapshot().stage,before);
     if(!calm)snap(e,'before');
     e.tap('orders');assert(e.session.status().includes('第2签接青椒'));e.tap('closeOrders');

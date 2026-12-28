@@ -20,7 +20,7 @@ function makeGame(port,images){
   const c=port.ctx,clock=port.now||Date.now;
   const slots=storage(port.storage,R);
   const ui={mode:'home',modal:'',save:slots.read(),s:null,hint:-1,pressed:'',turn:null,canUndo:false,review:!!port.review,
-    line:'',notice:slots.message(),rating:0,page:0,freeSteps:0};
+    line:'',notice:slots.message(),saveFailed:slots.readOnly(),rating:0,page:0,freeSteps:0};
   const sfx=port.sounds||{play:noop,configure:noop,hide:noop,show:noop,destroy:noop};
   const art=createStall(c,R,images.stall,images.food,port.surface,port.reward.label);
   const display=createUI(c,art,R,images.home,images.stall);
@@ -32,7 +32,9 @@ function makeGame(port,images){
   const screen=()=>ui.mode==='play'&&!ui.modal;
   function sync(){
     if(ui.review)return;
-    if(!slots.write(save))ui.notice=slots.message();
+    ui.saveFailed=!slots.write(save);
+    if(ui.saveFailed)ui.notice=slots.message();
+    else if(ui.notice===slots.message())ui.notice='';
     if(port.changed){
       port.changed({title:'撸串儿啦',level:save.current+1,cleared:save.stars.filter(Boolean).length,
         stars:save.stars.reduce((a,b)=>a+b,0),view:ui.modal||ui.mode},currentKey);
@@ -276,7 +278,8 @@ function makeGame(port,images){
     if(ui.turn)return;
     if(id==='shelf'&&cur().level===0){flash('先取空一盘，木架下的新盘就会滑入');paint();return}
     sfx.play('tap');
-    if(id==='home'){
+    if(id==='goHome')open('home');
+    else if(id==='home'){
       if(returnToGame){ui.mode='play';ui.modal='pause';returnToGame='';ui.notice='';line();repaint()}
       else open('home');
     }else if(id==='start')start(save.current);

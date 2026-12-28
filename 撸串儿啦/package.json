@@ -8,7 +8,8 @@
     "test": "node tests/suite.cjs",
     "start": "node tools/serve.cjs",
     "levels": "node tools/levels.cjs",
-    "verify": "npm run build && npm test"
+    "verify": "npm run build && npm run test:miniapp && npm test",
+    "test:miniapp": "node --test tests/miniapp/*.test.cjs"
   },
   "devDependencies": {
     "@napi-rs/canvas": "0.1.100",

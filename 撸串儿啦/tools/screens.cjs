@@ -6,7 +6,7 @@ fs.mkdirSync(output,{recursive:true});
  const images=await artwork();
  const width=390,height=844,all=[];
  function shot(e,k){let dst=path.join(output,k+'.png');e.shoot(dst);const buffer=createCanvas(width,height);buffer.getContext('2d').putImageData(e.canvas.getContext('2d').getImageData(0,0,width,height),0,0);all.push(buffer)}
- let e=env(images);shot(e,'home');e.tap('map');shot(e,'map');e.tap('home');e.tap('book');shot(e,'book');e.tap('home');e.tap('settings');shot(e,'settings');e.tap('home');
+ let e=env(images);shot(e,'home');e.tap('map');shot(e,'map');e.tap('home');e.tap('book');shot(e,'book');e.tap('home');e.tap('settings');shot(e,'settings');e.tap('goHome');
  e.start();shot(e,'first');e.tap(0);e.tap(1,false);e.frame(310);shot(e,'slide');e.settle();e.tap('pause');shot(e,'pause');e.session.destroy();
  for(const k of [2,3,4,5,6,7,8,11,15,19,20,23,30]){
   e=env(images,{level:k-1});e.tap('start');if(e.session.snapshot().modal==='lesson'){if(k===7)shot(e,'lesson');e.tap('resume')}

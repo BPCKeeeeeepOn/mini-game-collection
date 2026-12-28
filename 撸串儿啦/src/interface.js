@@ -170,8 +170,8 @@ function createUI(c,art,R,home,stall){
       button('pref:'+key,on?'已开':'已关',580,y+29,218,116,on?'jade':'wood');
       if(i<2)path([[132,y+232],[810,y+232]],null,'#daac7c',3);
     }
-    text('闯关记录自动保存在本机',W/2,1648,37,'#ffeab9',650,'center','#40170a');
-    button('home','回到首页',196,1782,549,140,'sun','home');
+    text(ui.saveFailed?'进度暂时保留在本次游戏':'闯关记录自动保存在本机',W/2,1648,37,'#ffeab9',650,'center','#40170a');
+    button('goHome','回到首页',196,1782,549,140,'sun','home');
   }
   function play(trim){
     art.paint(ui.s,ui.hint,ui.turn);
@@ -297,7 +297,7 @@ function createUI(c,art,R,home,stall){
       button('map','选关',486,1153,301,122,'jade','map');
       button('settings','设置',154,1330,301,122,'wood','settings');
       button('home','首页',486,1330,301,122,'jade','home');
-      text(ui.notice&&ui.notice.includes('存储')?'进度暂时保留在本次游戏':'本局进度已保留',W/2,1519,32,'#834828',550);
+      text(ui.saveFailed?'进度暂时保留在本次游戏':'本局进度已保留',W/2,1519,32,'#834828',550);
     }
   }
   function render(model,now,view){

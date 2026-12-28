@@ -7,16 +7,18 @@ function stamp(json){
   return n>>>0;
 }
 function storage(io,rules){
-  let revision=0,last=-1,locked=false,notice='';
+  let revision=0,last=-1,locked='',notice='';
   function read(){
     const slots=[];
     for(let key=0;key<2;key++)try{
-      const raw=io.get(prefix+key);
+      let raw;
+      // An unreadable slot may hold the newest save. Never overwrite it.
+      try{raw=io.get(prefix+key)}catch(_){locked='存档读取失败，本次只读';continue}
       if(!raw)continue;
       const record=JSON.parse(raw);
       if(!Number.isSafeInteger(record.revision)||record.revision<0||typeof record.json!=='string'||stamp(record.json)!==record.hash)throw Error('bad save');
       const value=JSON.parse(record.json);
-      if(value.version>version){locked=true;continue}
+      if(value.version>version){locked='存档版本较新，本次只读';continue}
       if(![1,2,3,4,5,version].includes(value.version)||!Array.isArray(value.stars)||value.stars.length!==30||!value.stars.every(v=>Number.isInteger(v)&&v>=0&&v<=3))throw Error('bad rating');
       const state=blank();
       let updated=false;
@@ -61,7 +63,7 @@ function storage(io,rules){
       }
       slots.push({key,revision:record.revision,value:state,updated});
     }catch(e){notice='已跳过损坏的存档'}
-    if(locked)notice='存档版本较新，本次只读';
+    if(locked)notice=locked;
     slots.sort((a,b)=>b.revision-a.revision);
     if(!slots.length)return blank();
     last=slots[0].key;revision=slots[0].revision;
@@ -79,7 +81,7 @@ function storage(io,rules){
       revision++;last=k;return true;
     }catch(e){notice='设备存储不可用，进度仅本次有效';return false}
   }
-  return {read,write,message:()=>notice};
+  return {read,write,readOnly:()=>!!locked,message:()=>notice};
 }
 function available(s){const i=s.stars.indexOf(0);return i<0?29:i}
 module.exports={blank,storage,available,stamp};

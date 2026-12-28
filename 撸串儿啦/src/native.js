@@ -25,6 +25,7 @@ function connect(wx,canvas,opts={}){
     ctx=canvas.getContext('2d');
     ctx.scale(canvas.width/view.width,canvas.height/view.height);
     if(game)game.resize(view);
+    else if(loadId&&!dead)splash();
   }
   size(opts.width,opts.height);
   const request=canvas.requestAnimationFrame?cb=>canvas.requestAnimationFrame(cb):
@@ -50,14 +51,15 @@ function connect(wx,canvas,opts={}){
     if(wx.createOffscreenCanvas)return wx.createOffscreenCanvas({type:'2d',width:w,height:h});
     return null;
   }
-  function splash(line){
+  function splash(){
+    const line=failed?'加载未完成，轻触重试':'正在摆盘…';
     ctx.fillStyle='#321707';ctx.fillRect(0,0,view.width,view.height);
     ctx.fillStyle='#ffdfa1';ctx.textAlign='center';ctx.textBaseline='middle';ctx.font='bold 23px sans-serif';
     ctx.fillText('撸串儿啦',view.width/2,view.height/2-22);
     ctx.font='15px sans-serif';ctx.fillText(line,view.width/2,view.height/2+26);
   }
   function launch(){
-    const n=++loadId;failed=false;splash('正在摆盘…');
+    const n=++loadId;failed=false;splash();
     return Promise.all(['home.jpg','stall.jpg','food.png'].map(load)).then(([home,stall,food])=>{
       if(dead||n!==loadId)return;
       game=makeGame({ctx,view,request,cancel,surface,
@@ -69,7 +71,7 @@ function connect(wx,canvas,opts={}){
     }).catch(e=>{
       if(dead||n!==loadId)return;
       console.error('[撸串儿啦] 启动失败',e);
-      failed=true;splash('加载未完成，轻触重试');
+      failed=true;splash();
     });
   }
   const ready=launch();
